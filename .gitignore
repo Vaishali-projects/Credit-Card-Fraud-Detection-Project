@@ -1,0 +1,14 @@
+Ignore the large dataset file
+creditcard.csv
+
+Ignore Python cache files
+pycache/
+*.pyc
+
+Ignore environment files
+.env
+venv/
+*.env
+
+Ignore system files (e.g., from macOS)
+.DS_Store
